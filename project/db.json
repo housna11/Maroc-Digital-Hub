@@ -1,0 +1,55 @@
+{
+  "users": [
+    {
+      "id": "7d6d",
+      "name": "housna",
+      "email": "housna@gmail.com",
+      "password": "12345",
+      "role": "Admin"
+    },
+    {
+      "id": "5be9",
+      "name": "hanaa",
+      "email": "sana@gmail.com",
+      "password": "123",
+      "role": "Investisseur"
+    }
+  ],
+  "startups": [
+    {
+      "id": "1",
+      "nom": "SmartAI",
+      "secteur": "IA/Data"
+    },
+    {
+      "id": "2",
+      "nom": "Shopify Maroc",
+      "secteur": "Voyage"
+    },
+    {
+      "id": "3",
+      "nom": "GoTravel",
+      "secteur": "Voyage"
+    },
+    {
+      "id": "4",
+      "nom": "housna",
+      "secteur": "Voyage"
+    },
+    {
+      "id": "5",
+      "nom": "SmartAI",
+      "secteur": "IA/Data"
+    }
+  ],
+  "events": [
+    {
+      "id": "7b46",
+      "titre": "Développement Web",
+      "date": "2025-10-11",
+      "lieu": "Casa",
+      "description": "hhhhhousna"
+    }
+  ],
+  "messages": []
+}
