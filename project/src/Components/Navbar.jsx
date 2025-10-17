@@ -14,13 +14,13 @@ const Navbar = () => {
         <Link to="/Accueil" className="text-teal-700 font-semibold hover:underline">
           Accueil
         </Link>
-        <Link to="/Événements" className="text-teal-700 font-semibold hover:underline">
+        <Link to="/Evénements" className="text-teal-700 font-semibold hover:underline">
           Événements
         </Link>
         <Link to="Discussion" className="text-teal-700 font-semibold hover:underline">
           Forum
         </Link>
-        <Link to="/Événements" className="text-teal-700 font-semibold hover:underline">
+        <Link to="/Mes_Evenements" className="text-teal-700 font-semibold hover:underline">
            Mes Événements
         </Link>
         <Link to="/Dashboard" className="text-teal-700 font-semibold hover:underline">
